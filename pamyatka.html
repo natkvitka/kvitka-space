@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#faf5f0" />
+  <title>Особиста терапія · Наталія Квітка</title>
+  <meta name="description" content="Пам'ятка для клієнток: умови співпраці, оплата і Zoom-кімната." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta property="og:title" content="Особиста терапія з Наталією Квіткою" />
+  <meta property="og:description" content="Умови співпраці, оплата і Zoom-кімната — все в одному місці." />
+  <meta property="og:image" content="https://nataliakvitka.com/public/kvitka/og.jpg" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23cda79b'/%3E%3Ctext x='50' y='70' font-size='60' text-anchor='middle' fill='%23fffdfa'%3E%E2%9C%BE%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --cream: #faf5f0; --sage: #cda79b; --deep: #a97c6f; --tint: rgba(205,167,155,.16);
+      --ink: #382e2a; --muted: #8a766e; --line: rgba(43,36,31,.1); --white: #fffdfa;
+      --display: "Playfair Display", Georgia, serif;
+      --body: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--cream); color: var(--ink); font: 16px/1.6 var(--body); }
+    a { color: var(--deep); }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 0 16px; }
+
+    .hero { position: relative; min-height: 420px; display: flex; align-items: flex-end; overflow: hidden; border-radius: 0 0 32px 32px; }
+    .hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; }
+    .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(56,46,42,0) 30%, rgba(56,46,42,.78)); }
+    .hero .wrap { position: relative; z-index: 1; padding-bottom: 36px; color: var(--white); width: 100%; }
+    .hero h1 { font: 500 clamp(34px, 8vw, 54px)/1.08 var(--display); margin: 0 0 8px; }
+    .hero p { margin: 0; opacity: .9; }
+
+    section { padding: 40px 0 0; }
+    h2 { font: 500 clamp(26px, 6vw, 34px)/1.2 var(--display); margin: 0 0 16px; }
+    .card { background: var(--white); border: 1px solid var(--line); border-radius: 18px; padding: 22px 20px; }
+    .card + .card { margin-top: 12px; }
+    p { margin: 0 0 12px; }
+    p:last-child { margin-bottom: 0; }
+
+    .price { text-align: center; background: var(--tint); border-radius: 18px; padding: 28px 20px; }
+    .price strong { display: block; font: 600 clamp(32px, 8vw, 42px)/1.1 var(--display); margin: 6px 0; }
+    .price small { color: var(--muted); }
+
+    ol.rules { list-style: none; counter-reset: r; padding: 0; margin: 0; }
+    ol.rules li { counter-increment: r; position: relative; padding: 18px 0 18px 48px; border-top: 1px solid var(--line); }
+    ol.rules li:first-child { border-top: 0; padding-top: 4px; }
+    ol.rules li::before { content: counter(r); position: absolute; left: 0; top: 16px; width: 32px; height: 32px; border-radius: 50%; background: var(--tint); color: var(--deep); font-weight: 700; font-size: 14px; display: grid; place-items: center; }
+    ol.rules li:first-child::before { top: 2px; }
+    ol.rules h3 { font-size: 16px; margin: 0 0 4px; }
+    ol.rules p { margin: 0 0 6px; }
+
+    .grid { display: grid; gap: 12px; }
+    @media (min-width: 640px) { .grid { grid-template-columns: 1fr 1fr; } }
+    .label { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 12px 0 2px; }
+    .label:first-of-type { margin-top: 0; }
+    .val { font-weight: 600; word-break: break-word; }
+    .copy { display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .copy button { border: 1px solid var(--line); background: var(--cream); color: var(--deep); border-radius: 999px; padding: 3px 12px; font: 600 12px var(--body); cursor: pointer; }
+    .btn { display: inline-block; margin-top: 14px; background: var(--deep); color: var(--white); text-decoration: none; border-radius: 999px; padding: 12px 24px; font-weight: 600; }
+    .todo { background: #fff3cd; color: #6b5200; border-radius: 6px; padding: 0 4px; }
+
+    .sign { text-align: center; padding: 40px 0 56px; }
+    .sign p { font: 500 italic 20px/1.4 var(--display); }
+    footer { text-align: center; color: var(--muted); font-size: 14px; padding: 0 16px 40px; }
+    footer a { margin: 0 8px; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <img src="./public/kvitka/hero.jpg" alt="Наталія Квітка" fetchpriority="high" />
+    <div class="wrap">
+      <h1>Особиста терапія</h1>
+      <p>з Наталією Квіткою · гештальт-терапевтка</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <h2>Вітаю вас</h2>
+      <div class="card">
+        <p>Ви тут, бо вирішили почати особисту терапію зі мною. На цій сторінці зібрано все, що потрібно знати перед початком: вартість, як проходять зустрічі, як оплатити і як під'єднатися до Zoom.</p>
+        <p>Прошу виділити кілька хвилин і уважно ознайомитися. Саме за цими домовленостями ми будемо далі працювати.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="price">
+        Вартість 50-хвилинної сесії
+        <strong>1250 Kč = 50 €</strong>
+        <small>Перша зустріч — 60 хвилин · оплата до сесії</small>
+      </div>
+    </section>
+
+    <section>
+      <h2>Правила співпраці</h2>
+      <div class="card">
+        <ol class="rules">
+          <li><h3>Конфіденційність</h3><p>Уся інформація, якою ви ділитеся на сесіях, є повністю конфіденційною. Це стосується обох сторін.</p></li>
+          <li><h3>Тривалість співпраці</h3><p>Рекомендовано пройти 10–15 сесій як цілісний курс, щоб відчути глибший ефект. Також можливі зустрічі за окремим запитом. Ми можемо працювати й у довготривалій терапії — це залежить від вашого запиту та потреб.</p></li>
+          <li><h3>Тривалість і частота зустрічей</h3><p>Сесія триває 50 хв. Перша зустріч — 60 хв. Зустрічі відбуваються 1 раз на тиждень або раз на два тижні (за домовленістю).</p></li>
+          <li><h3>Оплата</h3><p>Вартість сесії — 1250 крон = 50 євро. Оплата здійснюється до сесії. Підтвердження (скрін) надсилайте в Telegram. Вартість може переглядатися раз на рік.</p></li>
+          <li><h3>Пунктуальність</h3><p>Будь ласка, приходьте вчасно. У разі запізнення сесія скорочується на відповідний час.</p></li>
+          <li><h3>Скасування сесії</h3><p>Якщо не можете бути — попередьте мінімум за 24 години. Скасування в день сесії — половина оплати. Винятки — хвороба або форс-мажор.</p><p>Якщо ви не попередили і просто не з'явились — сесія вважається проведеною, кошти не повертаються.</p></li>
+          <li><h3>Регулярність</h3><p>Пропуски впливають на динаміку процесу. Рекомендую уникати частих перерв.</p></li>
+          <li><h3>Завершення терапії</h3><p>Ви можете завершити терапію в будь-який момент. Прошу попередити мене заздалегідь і прийти на завершальну сесію — вона важлива для закриття контакту.</p></li>
+          <li><h3>Право терапевта</h3><p>Я також можу припинити роботу в разі систематичних порушень домовленостей — із попередженням та завершальною сесією.</p></li>
+          <li><h3>Технічні збої (Zoom, зв'язок, світло)</h3><p>Не вважаються пропуском. Домовляємося про перенесення.</p></li>
+          <li><h3>Години для зв'язку</h3><p>Я на зв'язку з 09:00 до 20:00 щодо організаційних питань, окрім вихідних і святкових днів.</p></li>
+          <li><h3>Супротив у терапії</h3><p>У процесі можуть з'являтися знецінення, злість, сумніви. Це природна частина глибинної роботи. Прошу обговорювати це на сесії.</p></li>
+          <li><h3>Переписка</h3><p>Комунікація поза сесією — тільки щодо дати та часу. Обговорення особистих питань — тільки на терапії. Інсайти, запитання, важливі теми — нотуйте і приносьте на зустріч.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section>
+      <h2>Оплата</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="label">Банківський переказ (CZK або EUR)</div>
+          <div class="label">IBAN</div>
+          <div class="copy"><span class="val" id="iban">CZ08 5500 0000 0016 1775 2004</span><button data-copy="iban">Копіювати</button></div>
+          <div class="label">SWIFT / BIC</div>
+          <div class="val">RZBCCZPP</div>
+          <div class="label">Номер рахунку (Чехія)</div>
+          <div class="copy"><span class="val" id="acc">1617752004 / 5500</span><button data-copy="acc">Копіювати</button></div>
+          <div class="label">Банк</div>
+          <div class="val">Raiffeisenbank a.s., Czech Republic</div>
+        </div>
+        <div class="card">
+          <div class="label">PayPal</div>
+          <div class="copy"><span class="val" id="pp">nat19derun@gmail.com</span><button data-copy="pp">Копіювати</button></div>
+          <p style="margin-top:16px">Після оплати надішліть, будь ласка, скрін підтвердження мені в Telegram.</p>
+          <a class="btn" href="https://t.me/Kvitka7778" target="_blank" rel="noreferrer">Написати в Telegram</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Працюємо в Zoom</h2>
+      <div class="grid">
+        <div class="card">
+          <p>У домовлений час переходьте за посиланням:</p>
+          <div class="label">Посилання</div>
+          <div class="val"><a href="https://us06web.zoom.us/j/5741695666" target="_blank" rel="noreferrer">us06web.zoom.us/j/5741695666</a></div>
+          <a class="btn" href="https://us06web.zoom.us/j/5741695666" target="_blank" rel="noreferrer">Увійти в Zoom</a>
+          <div class="label">Ідентифікатор</div>
+          <div class="copy"><span class="val" id="zid">574 169 5666</span><button data-copy="zid">Копіювати</button></div>
+          <p style="margin-top:14px"><strong>Посилання постійне і незмінне.</strong></p>
+        </div>
+        <div class="card">
+          <div class="label">Рекомендую</div>
+          <p>Знайдіть тихе й безпечне місце, де вас не будуть турбувати.</p>
+          <p>Майте навушники та стабільний інтернет.</p>
+          <p>За добу попереджайте про перенесення чи скасування сесії.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="sign">
+      <p>Поставте лайк 👍 на повідомлення з цією сторінкою — це буде ваш підпис, що ви ознайомлені з умовами.</p>
+      <p style="font-size:16px;font-style:normal;font-family:var(--body);margin-top:18px">Дякую за увагу! До зустрічі в нашому терапевтичному просторі 💛</p>
+    </div>
+  </main>
+
+  <footer>
+    <a href="https://t.me/Kvitka7778" target="_blank" rel="noreferrer">Telegram</a>
+    <a href="https://wa.me/420722295445" target="_blank" rel="noreferrer">WhatsApp</a>
+    <a href="https://instagram.com/kvitka__nata" target="_blank" rel="noreferrer">Instagram</a>
+  </footer>
+
+  <script>
+    document.querySelectorAll("[data-copy]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var t = document.getElementById(b.dataset.copy).textContent.trim();
+        try { navigator.clipboard.writeText(t); b.textContent = "Скопійовано"; setTimeout(function () { b.textContent = "Копіювати"; }, 1500); } catch (e) {}
+      });
+    });
+  </script>
+</body>
+</html>
